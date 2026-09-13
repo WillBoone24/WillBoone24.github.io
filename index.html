@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Will Boone — Systems &amp; Security Engineering</title>
-<meta name="description" content="Will Boone — CS student at the University of Arkansas building network security and systems tooling in Go and Python: a real-time intrusion detection system, a malware analysis sandbox, and a distributed job-queue system.">
+<meta name="description" content="Will Boone — CS student at the University of Arkansas building network security, AI-assisted security tooling, and systems software in Go and Python: a real-time intrusion detection system, a malware analysis sandbox, an AI-assisted security analysis platform, and more.">
 <meta name="author" content="Will Boone">
 
 <!-- Favicon -->
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://willboone24.github.io">
 <meta property="og:title" content="Will Boone — Systems &amp; Security Engineering">
-<meta property="og:description" content="CS student at the University of Arkansas building network security and systems tooling in Go and Python: a real-time IDS, a malware analysis sandbox, and a distributed job-queue system.">
+<meta property="og:description" content="CS student at the University of Arkansas building network security, AI-assisted security tooling, and systems software in Go and Python: a real-time IDS, a malware analysis sandbox, and an AI-assisted security analysis platform.">
 <meta property="og:image" content="https://willboone24.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
 <!-- Twitter/X card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Will Boone — Systems &amp; Security Engineering">
-<meta name="twitter:description" content="CS student at the University of Arkansas building network security and systems tooling in Go and Python.">
+<meta name="twitter:description" content="CS student at the University of Arkansas building network security, AI-assisted security tooling, and systems software in Go and Python.">
 <meta name="twitter:image" content="https://willboone24.github.io/og-image.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -271,7 +271,7 @@
   /* ---------- STACK ---------- */
   .stack-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    grid-template-columns: repeat(5, 1fr);
     gap: 1px;
     background: var(--border-soft);
     border: 1px solid var(--border-soft);
@@ -354,6 +354,33 @@
     padding: 3px 9px;
     border-radius: 4px;
   }
+
+  /* ---------- CERTIFICATIONS (subtle, secondary to stack) ---------- */
+  .cert-strip {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-soft);
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .cert-strip .cert-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-right: 2px;
+  }
+  .cert-tag {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--text-dim);
+    border: 1px solid var(--border-soft);
+    padding: 3px 9px;
+    border-radius: 4px;
+  }
   .card-link {
     font-family: var(--font-mono);
     font-size: 12.5px;
@@ -398,6 +425,11 @@
     .card.wide { grid-column: span 1; }
     .nav-links { display: none; }
     header.hero { padding: 56px 0 48px; }
+    .stack-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  @media (max-width: 480px) {
+    .stack-grid { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -423,13 +455,15 @@
         I'm <strong>Will Boone</strong>, a Computer Science student at the
         <strong>University of Arkansas</strong> (GPA 3.84). I build
         low-level network and security tooling — a real-time intrusion
-        detection system, a malware analysis sandbox, a distributed
-        job-queue — mostly in Go and Python, where reliability isn't
-        optional.
+        detection system, a malware analysis sandbox, an AI-assisted
+        security analysis platform, a distributed job-queue, and a handful
+        of cipher and game projects on the side — mostly in Go and Python,
+        where reliability isn't optional.
       </p>
       <div class="cta-row">
         <a class="btn btn-primary" href="resume.pdf" target="_blank" rel="noopener">↓ Resume</a>
         <a class="btn btn-secondary" href="https://github.com/WillBoone24" target="_blank" rel="noopener">⌥ GitHub</a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/will-boone-5360982b7/" target="_blank" rel="noopener">in LinkedIn</a>
         <a class="btn btn-secondary" href="#contact">✉ Contact</a>
       </div>
     </div>
@@ -462,12 +496,23 @@
       <div class="stack-item"><div class="k">Languages</div><div class="v">Java</div></div>
       <div class="stack-item"><div class="k">Languages</div><div class="v">JavaScript</div></div>
       <div class="stack-item"><div class="k">Languages</div><div class="v">SQL</div></div>
+      <div class="stack-item"><div class="k">Languages</div><div class="v">Scala</div></div>
       <div class="stack-item"><div class="k">Tools</div><div class="v">libpcap</div></div>
       <div class="stack-item"><div class="k">Tools</div><div class="v">YARA</div></div>
       <div class="stack-item"><div class="k">Tools</div><div class="v">FastAPI</div></div>
       <div class="stack-item"><div class="k">Tools</div><div class="v">SQLAlchemy</div></div>
+      <div class="stack-item"><div class="k">Tools</div><div class="v">MCP</div></div>
+      <div class="stack-item"><div class="k">Tools</div><div class="v">Anthropic API</div></div>
       <div class="stack-item"><div class="k">Framework</div><div class="v">MITRE ATT&amp;CK</div></div>
       <div class="stack-item"><div class="k">Coursework</div><div class="v">Databases &amp; AI</div></div>
+    </div>
+    <div class="cert-strip">
+      <span class="cert-label">Certified —</span>
+      <span class="cert-tag">Claude Platform 101</span>
+      <span class="cert-tag">Intro to MCP</span>
+      <span class="cert-tag">Claude Code in Action</span>
+      <span class="cert-tag">Claude with the Anthropic API</span>
+      <span class="cert-tag">Intro to Claude Cowork</span>
     </div>
   </div>
 </section>
@@ -479,12 +524,41 @@
         <div class="section-label">02 / Projects</div>
         <h2>Selected work</h2>
       </div>
-      <div class="section-note">3 projects · Summer 2026</div>
+      <div class="section-note">7 projects · 2026</div>
     </div>
 
     <div class="project-grid">
 
       <div class="card wide">
+        <div class="card-top">
+          <h3>Verity — AI-Assisted Security Analysis Platform</h3>
+          <span class="card-status status-done">Shipped</span>
+        </div>
+        <p>
+          An AI-assisted security-analysis platform that gives an LLM
+          controlled, tool-mediated access to a codebase to investigate and
+          produce evidence-backed findings, instead of just asking it to
+          "look at the code and find bugs." Every finding passes a strict
+          evidence → location → severity validation pipeline and is
+          rejected if it's backed only by general security knowledge
+          rather than something actually observed in the repo. Ships with
+          deterministic tools (secret scanning, dependency parsing, YARA),
+          a from-scratch TF-IDF security-knowledge retrieval layer, an MCP
+          server for use from Claude Desktop, and a 10-repository
+          evaluation harness scoring precision/recall against nine CWE
+          classes including SQL injection, hardcoded credentials, and
+          path traversal.
+        </p>
+        <div class="tag-row">
+          <span class="tag">Python</span>
+          <span class="tag">LLM agents</span>
+          <span class="tag">MCP</span>
+          <span class="tag">Evaluation harness</span>
+        </div>
+        <a class="card-link" href="https://github.com/WillBoone24/verity" target="_blank" rel="noopener">View repository →</a>
+      </div>
+
+      <div class="card">
         <div class="card-top">
           <h3>go-sentinel — Network Intrusion Detection Tool</h3>
           <span class="card-status status-done">Shipped</span>
@@ -533,6 +607,32 @@
 
       <div class="card">
         <div class="card-top">
+          <h3>Cipher Suite — Five Themed Encryption Tools</h3>
+          <span class="card-status status-done">Shipped</span>
+        </div>
+        <p>
+          Five distinct cipher implementations across five languages, each
+          wrapping a real, audited cryptographic primitive in a themed
+          key-derivation gimmick: a periodic-table compound cipher over
+          AES-256-GCM (Python), a chess-opening-keyed suite with a
+          Knight's Tour substitution cipher and a Feistel network (Java),
+          a Texas Hold'em hand as key material for AES-256-GCM (C++), an
+          HMAC-SHA256 cipher keyed on city founding years (Go), and a
+          date-derived cipher with a full CLI walkthrough mode (Scala).
+        </p>
+        <div class="tag-row">
+          <span class="tag">Python</span>
+          <span class="tag">Java</span>
+          <span class="tag">C++</span>
+          <span class="tag">Go</span>
+          <span class="tag">Scala</span>
+          <span class="tag">Cryptography</span>
+        </div>
+        <a class="card-link" href="https://github.com/WillBoone24/Ciphers-and-Crypto-Stuff" target="_blank" rel="noopener">View repository →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
           <h3>Distributed Task Scheduler</h3>
           <span class="card-status status-done">Shipped</span>
         </div>
@@ -556,6 +656,56 @@
         <a class="card-link" href="https://github.com/WillBoone24/distributed-task-scheduler" target="_blank" rel="noopener">View repository →</a>
       </div>
 
+      <div class="card wide">
+        <div class="card-top">
+          <h3>Overwritten — Text-Based Superhero RPG</h3>
+          <span class="card-status status-done">Shipped</span>
+        </div>
+        <p>
+          A full browser-based superhero RPG built as a single
+          self-contained HTML/JS/CSS file: a 100-power catalog, branching
+          character origins, and a 20-act story arc escalating from
+          street-level threats to a multiversal cosmic final boss that can
+          only be beaten with kit-specific puzzle logic, not bigger
+          numbers. A Go backend was layered on afterward to add optional
+          accounts, JWT-authenticated sessions, and save/load persistence
+          — guest mode still runs with zero network calls, exactly as
+          originally spec'd.
+        </p>
+        <div class="tag-row">
+          <span class="tag">JavaScript</span>
+          <span class="tag">Go</span>
+          <span class="tag">JWT auth</span>
+          <span class="tag">Game design</span>
+        </div>
+        <a class="card-link" href="https://github.com/WillBoone24/project-super-soldier" target="_blank" rel="noopener">View repository →</a>
+      </div>
+
+      <div class="card wide">
+        <div class="card-top">
+          <h3>Swashbuckler Samurai — Reusable Game Backend</h3>
+          <span class="card-status status-done">Shipped</span>
+        </div>
+        <p>
+          A generic Go backend and frontend skeleton extracted from
+          Overwritten's auth and persistence layer — bcrypt password
+          hashing, JWT sessions, SQLite-backed save slots, CORS
+          middleware, and a CI pipeline — so any future browser game can
+          plug in without reimplementing account infrastructure from
+          scratch. Since being spun out on its own, it's grown real
+          samurai-RPG content on top of that skeleton, including a
+          randomized rival-clan generator and an in-progress branching
+          story.
+        </p>
+        <div class="tag-row">
+          <span class="tag">Go</span>
+          <span class="tag">SQLite</span>
+          <span class="tag">CI/CD</span>
+          <span class="tag">Game backend</span>
+        </div>
+        <a class="card-link" href="https://github.com/WillBoone24/swashbuckler-samurai" target="_blank" rel="noopener">View repository →</a>
+      </div>
+
     </div>
   </div>
 </section>
@@ -571,6 +721,7 @@
       <div class="footer-links">
         <a class="btn btn-secondary" href="mailto:wboone@uark.edu">✉ Email</a>
         <a class="btn btn-secondary" href="https://github.com/WillBoone24" target="_blank" rel="noopener">⌥ GitHub</a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/will-boone-5360982b7/" target="_blank" rel="noopener">in LinkedIn</a>
         <a class="btn btn-secondary" href="tel:+18323128997">☎ (832) 312-8997</a>
       </div>
     </div>
@@ -589,6 +740,8 @@
     { type: 'output', text: '<span class="hl">✓ shipped</span> — libpcap capture, SYN-flood &amp; port-scan detection' },
     { type: 'prompt', text: './build --project gosandbox --status' },
     { type: 'output', text: '<span class="hl">20/20</span> days complete — threat scoring, MITRE ATT&amp;CK mapping' },
+    { type: 'prompt', text: './build --project verity --status' },
+    { type: 'output', text: '<span class="hl">11/11 phases</span> complete — agentic investigation, evidence-gated findings, MCP server' },
     { type: 'prompt', text: './build --project task-scheduler --status' },
     { type: 'output', text: '<span class="hl">✓ shipped</span> — 25+ jobs, 0 duplicate claims' },
     { type: 'prompt', text: 'open resume.pdf' }
